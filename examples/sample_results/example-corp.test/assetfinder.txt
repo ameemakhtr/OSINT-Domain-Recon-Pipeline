@@ -1,0 +1,5 @@
+example-corp.test
+www.example-corp.test
+API.EXAMPLE-CORP.TEST
+staging.example-corp.test
+unrelated-external-domain.org

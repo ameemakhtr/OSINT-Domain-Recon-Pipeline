@@ -1,0 +1,6 @@
+https://www.example-corp.test/index.html
+https://www.example-corp.test/about
+https://staging.example-corp.test/.env.bak
+https://api.example-corp.test/swagger/v1/schema.json
+https://dev-portal.example-corp.test/login?redirect=/dashboard
+https://thirdparty-cdn.org/.env

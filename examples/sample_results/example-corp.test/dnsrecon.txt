@@ -1,0 +1,5 @@
+[*] Performing General Enumeration of Domain: example-corp.test
+	 A example-corp.test 192.0.2.10
+	 A www.example-corp.test 192.0.2.11
+	 MX mail.example-corp.test 192.0.2.25
+	 NS ns1.example-corp.test 192.0.2.53

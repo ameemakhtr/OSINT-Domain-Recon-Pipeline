@@ -1,0 +1,4 @@
+https://www.example-corp.test
+https://api.example-corp.test
+https://vpn.example-corp.test
+https://dev-portal.example-corp.test

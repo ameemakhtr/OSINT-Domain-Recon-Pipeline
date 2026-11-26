@@ -1,0 +1,4 @@
+admin-db.example-corp.test
+api.example-corp.test
+vpn.example-corp.test
+mail.example-corp.test

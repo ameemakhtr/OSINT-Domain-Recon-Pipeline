@@ -1,0 +1,4 @@
+www.example-corp.test
+vpn.example-corp.test
+dev-portal.example-corp.test
+*.cdn.example-corp.test
