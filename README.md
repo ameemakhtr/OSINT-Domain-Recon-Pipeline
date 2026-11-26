@@ -1,5 +1,8 @@
 # Automated OSINT Domain Reconnaissance & Exposure Pipeline
 
+[![CI](https://github.com/ameemakhtr/OSINT-Domain-Recon-Pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/ameemakhtr/OSINT-Domain-Recon-Pipeline/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 Modular **passive-first** Open Source Intelligence (OSINT) toolchain and Python triage suite for automated **DNS/WHOIS discovery**, **multi-source subdomain deduplication**, **archived endpoint analysis**, **authorized active probing**, and structured JSON/Markdown reporting.
 
 > **Author:** Ameem Akhtar  
