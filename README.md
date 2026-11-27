@@ -10,6 +10,12 @@ Modular **passive-first** Open Source Intelligence (OSINT) toolchain and Python 
 
 ---
 
+## Problem Statement & Motivation
+
+Multi-tool OSINT workflows commonly require manually deduping overlapping subdomain files, risk unintended active probing against out-of-scope domains, fail silently on missing binaries, and leave analysts sifting through unstructured `.txt` logs. This project turns an ad-hoc reconnaissance workflow into a validated, passive-by-default Bash and Python pipeline that prioritizes exposed assets cleanly.
+
+---
+
 ## Engineering Refactoring Highlights
 
 This repository upgrades a baseline academic OSINT VM concept into a hardened, testable pipeline resolving common automation gaps:
@@ -55,6 +61,13 @@ bash scripts/osint.sh --dry-run example-corp.test
 # 3. Run unit tests
 python -m unittest discover -s tests -v
 ```
+
+---
+
+## Verified Outcomes & Conclusion
+
+* **Offline End-to-End Sample Triage (`example-corp.test`):** `osint_analyzer.py` consolidated `18` raw output lines into **`10` unique in-scope subdomains** (dropping out-of-scope external domains), identified `4` live hosts, prioritized **`2 High`** (`admin-db`, `vpn`) and **`3 Medium`** (`api`, `dev-portal`, `staging`) targets, and flagged **`3`** sensitive Wayback Machine URLs into structured JSON and Markdown reports.
+* **Cross-Platform Validation:** Bash syntax (`bash -n`), passive `--dry-run` safeguards, domain injection rejection, and Python triage rules are verified automatically in GitHub Actions CI.
 
 ---
 
