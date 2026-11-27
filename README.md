@@ -3,7 +3,7 @@
 [![CI](https://github.com/ameemakhtr/OSINT-Domain-Recon-Pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/ameemakhtr/OSINT-Domain-Recon-Pipeline/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-Modular **passive-first** Open Source Intelligence (OSINT) domain reconnaissance workflow (`CSLR` coursework), pairing established CLI recon tools (`WHOIS`, `DIG`, `Assetfinder`, `Sublist3r`, `Amass`, `Waybackurls`, `DNSRecon`, `WhatWeb`, `Httprobe`) with supporting Bash/Python verification and deduplication helpers.
+Modular **passive-first** Open Source Intelligence (OSINT) domain reconnaissance workflow, pairing established CLI recon tools (`WHOIS`, `DIG`, `Assetfinder`, `Sublist3r`, `Amass`, `Waybackurls`, `DNSRecon`, `WhatWeb`, `Httprobe`) with supporting Bash/Python verification and deduplication helpers.
 
 > **Author:** Ameem Akhtar  
 > **Focus:** OSINT Recon Workflows, Legal/Ethical Passive Scope & Exposure Triage
