@@ -75,4 +75,6 @@ python -m unittest discover -s tests -v
 
 ## Legal & Ethical Scope
 
-This toolkit is strictly for **educational lab exercises and explicitly authorized security assessments**. Passive lookups run by default; active probing flags (`--with-active`) must only be executed against domains you own or hold written authorization to test. All included sample fixtures use the RFC 2606 reserved `.test` TLD (`example-corp.test`) and non-routable `192.0.2.0/24` TEST-NET addresses.
+This toolkit is strictly for **educational lab exercises and explicitly authorized security assessments**, designed around privacy-law compliance (**GDPR**, **CCPA**, **PDPL**) and **CFAA / Computer Misuse Act** boundaries:
+* **Passive-First & Technical Scope Only:** Passive DNS/archive queries run by default (`whois`, `dig`, `assetfinder`, `sublist3r`, `amass -passive`, `waybackurls`), strictly scoping collection to technical infrastructure without scraping or storing personal data.
+* **Authorized Active Probing:** Active flags (`--with-active`) must only be executed against domains you own or hold written authorization to assess. All included sample fixtures use the RFC 2606 reserved `.test` TLD (`example-corp.test`) and non-routable `192.0.2.0/24` TEST-NET addresses.
