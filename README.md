@@ -3,10 +3,10 @@
 [![CI](https://github.com/ameemakhtr/OSINT-Domain-Recon-Pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/ameemakhtr/OSINT-Domain-Recon-Pipeline/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-Modular **passive-first** Open Source Intelligence (OSINT) toolchain and Python triage suite for automated **DNS/WHOIS discovery**, **multi-source subdomain deduplication**, **archived endpoint analysis**, **authorized active probing**, and structured JSON/Markdown reporting.
+Modular **passive-first** Open Source Intelligence (OSINT) domain reconnaissance workflow (`CSLR` coursework), pairing established CLI recon tools (`WHOIS`, `DIG`, `Assetfinder`, `Sublist3r`, `Amass`, `Waybackurls`, `DNSRecon`, `WhatWeb`, `Httprobe`) with supporting Bash/Python verification and deduplication helpers.
 
 > **Author:** Ameem Akhtar  
-> **Focus:** OSINT Recon Automation, Attack Surface Management & Secure Tooling
+> **Focus:** OSINT Recon Workflows, Legal/Ethical Passive Scope & Exposure Triage
 
 ---
 
@@ -41,11 +41,13 @@ This repository upgrades a baseline academic OSINT VM concept into a hardened, t
 
 ## Repository Structure
 
-* [`scripts/install.sh`](./scripts/install.sh) — Debian/Kali toolchain installer & `--check-only` health check.
-* [`scripts/osint.sh`](./scripts/osint.sh) — Safe, modular OSINT runner (`--dry-run`, `--with-active`, `--wayback-limit`).
-* [`scripts/osint_analyzer.py`](./scripts/osint_analyzer.py) — Cross-platform output deduplicator, scope filter, risk classifier, and report generator.
-* [`examples/sample_results/example-corp.test/`](./examples/sample_results/example-corp.test/) — Synthetic RFC 2606 `.test` sample dataset for reproducible offline testing.
-* [`tests/test_osint_pipeline.py`](./tests/test_osint_pipeline.py) — Unit tests covering validation, deduplication, Wayback triage, report generation, and Bash syntax/dry-run verification.
+* **Core Recon Scripts:**
+  * [`scripts/install.sh`](./scripts/install.sh) — Debian/Kali dependency installer & `--check-only` check.
+  * [`scripts/osint.sh`](./scripts/osint.sh) — Passive-first OSINT recon runner (`--dry-run`, opt-in `--with-active`).
+* **Supporting Triage Helper & Offline Fixtures:**
+  * [`scripts/osint_analyzer.py`](./scripts/osint_analyzer.py) — Supporting output deduplicator, scope filter, and report generator.
+  * [`examples/sample_results/example-corp.test/`](./examples/sample_results/example-corp.test/) — Synthetic RFC 2606 `.test` sample dataset for reproducible offline testing.
+  * [`tests/test_osint_pipeline.py`](./tests/test_osint_pipeline.py) — Unit tests verifying domain validation, deduplication, Wayback triage, and Bash syntax/`--dry-run`.
 
 ---
 
